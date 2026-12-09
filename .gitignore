@@ -1,0 +1,15 @@
+# Virtuelle Python-Umgebung
+.venv/
+
+# Python-Cache und kompilierte Dateien
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Lokale VS-Code-Einstellungen
+.vscode/
+
+# Betriebssystemdateien
+.DS_Store
+Thumbs.db
