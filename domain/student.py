@@ -185,11 +185,11 @@ class Student:
 
         return gewichtete_notensumme / Decimal(benotete_ects)
 
-    def berechne_verbleibende_studiendauer(
+    def berechne_vergangene_monate(
         self,
         stand: date
     ) -> int:
-        """Berechnet die verbleibende Studiendauer in vollen Monaten."""
+        """Berechnet die seit Studienbeginn vergangenen vollen Monate."""
 
         if type(stand) is not date:
             raise ValueError(
@@ -205,9 +205,16 @@ class Student:
         if stand.day < self.studienbeginn.day:
             vergangene_monate -= 1
 
-        vergangene_monate = max(0, vergangene_monate)
+        return max(0, vergangene_monate)
+
+    def berechne_verbleibende_studiendauer(
+        self,
+        stand: date
+    ) -> int:
+        """Berechnet die verbleibende Studiendauer in vollen Monaten."""
 
         return max(
             0,
-            self.geplante_studiendauer_monate - vergangene_monate
+            self.geplante_studiendauer_monate
+            - self.berechne_vergangene_monate(stand)
         )
