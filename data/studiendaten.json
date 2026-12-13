@@ -1,0 +1,282 @@
+{
+    "student": {
+        "matrikelnummer": "DEMO001",
+        "studienbeginn": "2025-01-01",
+        "geplante_studiendauer_monate": 36,
+        "zielnote": "2.0"
+    },
+    "studiengang": {
+        "studiengang_kuerzel": "BSC-SE",
+        "bezeichnung": "Softwareentwicklung",
+        "module": [
+            {
+                "modul_kuerzel": "M01",
+                "bezeichnung": "Einf?hrung in die Informatik",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M02",
+                "bezeichnung": "Grundlagen der Programmierung",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M03",
+                "bezeichnung": "Mathematik f?r Informatiker",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M04",
+                "bezeichnung": "Wissenschaftliches Arbeiten",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M05",
+                "bezeichnung": "Datenbanken",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M06",
+                "bezeichnung": "Objektorientierte Programmierung",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M07",
+                "bezeichnung": "Webentwicklung",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M08",
+                "bezeichnung": "Software Engineering",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M09",
+                "bezeichnung": "Praxisprojekt Programmierung",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M10",
+                "bezeichnung": "Algorithmen und Datenstrukturen",
+                "ects": 10
+            },
+            {
+                "modul_kuerzel": "M11",
+                "bezeichnung": "Softwarearchitektur",
+                "ects": 10
+            },
+            {
+                "modul_kuerzel": "M12",
+                "bezeichnung": "Projekt Softwareentwicklung",
+                "ects": 10
+            },
+            {
+                "modul_kuerzel": "M13",
+                "bezeichnung": "Objektorientierte und funktionale Programmierung mit Python",
+                "ects": 10
+            },
+            {
+                "modul_kuerzel": "M14",
+                "bezeichnung": "DevOps",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M15",
+                "bezeichnung": "IT-Sicherheit",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M16",
+                "bezeichnung": "Betriebssysteme",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M17",
+                "bezeichnung": "Rechnernetze",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M18",
+                "bezeichnung": "Agiles Projektmanagement",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M19",
+                "bezeichnung": "Cloud Computing",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M20",
+                "bezeichnung": "Softwarequalit?t und Testen",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M21",
+                "bezeichnung": "Mobile Anwendungsentwicklung",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M22",
+                "bezeichnung": "Mensch-Computer-Interaktion",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M23",
+                "bezeichnung": "IT-Recht",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M24",
+                "bezeichnung": "Verteilte Systeme",
+                "ects": 10
+            },
+            {
+                "modul_kuerzel": "M25",
+                "bezeichnung": "Ethik und Nachhaltigkeit",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M26",
+                "bezeichnung": "K?nstliche Intelligenz",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M27",
+                "bezeichnung": "Data Analytics",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M28",
+                "bezeichnung": "Wahlpflichtmodul",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M29",
+                "bezeichnung": "Seminar Softwareentwicklung",
+                "ects": 5
+            },
+            {
+                "modul_kuerzel": "M30",
+                "bezeichnung": "Bachelorarbeit",
+                "ects": 10
+            }
+        ]
+    },
+    "belegungen": [
+        {
+            "modul_kuerzel": "M01",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2025-02-01",
+                "note": "1.3"
+            }
+        },
+        {
+            "modul_kuerzel": "M02",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2025-03-13",
+                "note": "3.3"
+            }
+        },
+        {
+            "modul_kuerzel": "M03",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2025-04-22",
+                "note": "2.0"
+            }
+        },
+        {
+            "modul_kuerzel": "M04",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2025-06-01",
+                "note": "2.7"
+            }
+        },
+        {
+            "modul_kuerzel": "M05",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2025-07-11",
+                "note": "1.7"
+            }
+        },
+        {
+            "modul_kuerzel": "M06",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2025-08-20",
+                "note": "3.0"
+            }
+        },
+        {
+            "modul_kuerzel": "M07",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2025-09-29",
+                "note": "1.7"
+            }
+        },
+        {
+            "modul_kuerzel": "M08",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2025-11-08",
+                "note": "2.7"
+            }
+        },
+        {
+            "modul_kuerzel": "M09",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2025-12-18",
+                "note": null
+            }
+        },
+        {
+            "modul_kuerzel": "M10",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2026-01-27",
+                "note": "2.3"
+            }
+        },
+        {
+            "modul_kuerzel": "M11",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2026-03-08",
+                "note": "1.3"
+            }
+        },
+        {
+            "modul_kuerzel": "M12",
+            "bearbeitungsstatus": "ABGESCHLOSSEN",
+            "pruefungsleistung": {
+                "abschlussdatum": "2026-04-17",
+                "note": "3.3"
+            }
+        },
+        {
+            "modul_kuerzel": "M13",
+            "bearbeitungsstatus": "IN_BEARBEITUNG",
+            "pruefungsleistung": null
+        },
+        {
+            "modul_kuerzel": "M14",
+            "bearbeitungsstatus": "IN_BEARBEITUNG",
+            "pruefungsleistung": null
+        },
+        {
+            "modul_kuerzel": "M15",
+            "bearbeitungsstatus": "IN_BEARBEITUNG",
+            "pruefungsleistung": null
+        },
+        {
+            "modul_kuerzel": "M16",
+            "bearbeitungsstatus": "OFFEN",
+            "pruefungsleistung": null
+        }
+    ]
+}
