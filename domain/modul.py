@@ -1,3 +1,4 @@
+
 """Repräsentiert ein Modul innerhalb eines Studiengangs."""
 
 
@@ -18,9 +19,14 @@ class Modul:
         if not isinstance(bezeichnung, str) or not bezeichnung.strip():
             raise ValueError("Die Modulbezeichnung darf nicht leer sein.")
 
-        self.modul_kuerzel = modul_kuerzel.strip()
+        self._modul_kuerzel = modul_kuerzel.strip()
         self.bezeichnung = bezeichnung.strip()
         self.ects = ects
+
+    @property
+    def modul_kuerzel(self) -> str:
+        """Gibt das unveränderliche fachliche Modulkuerzel zurück."""
+        return self._modul_kuerzel
 
     @property
     def ects(self) -> int:

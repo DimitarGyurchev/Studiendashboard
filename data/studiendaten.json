@@ -11,7 +11,7 @@
         "module": [
             {
                 "modul_kuerzel": "M01",
-                "bezeichnung": "Einf?hrung in die Informatik",
+                "bezeichnung": "Einführung in die Informatik",
                 "ects": 5
             },
             {
@@ -21,7 +21,7 @@
             },
             {
                 "modul_kuerzel": "M03",
-                "bezeichnung": "Mathematik f?r Informatiker",
+                "bezeichnung": "Mathematik für Informatiker",
                 "ects": 5
             },
             {
@@ -106,7 +106,7 @@
             },
             {
                 "modul_kuerzel": "M20",
-                "bezeichnung": "Softwarequalit?t und Testen",
+                "bezeichnung": "Softwarequalität und Testen",
                 "ects": 5
             },
             {
@@ -136,7 +136,7 @@
             },
             {
                 "modul_kuerzel": "M26",
-                "bezeichnung": "K?nstliche Intelligenz",
+                "bezeichnung": "Künstliche Intelligenz",
                 "ects": 5
             },
             {
